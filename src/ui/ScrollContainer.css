@@ -1,0 +1,102 @@
+.scroll-container {
+    box-sizing: border-box;
+  }
+  
+  /* =====================
+     SCROLL MODES
+  ===================== */
+  
+  /* Vertical */
+  .scroll-container.vertical {
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+  
+  /* Horizontal */
+  .scroll-container.horizontal {
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+  
+  /* 🔥 BOTH (FIXED) */
+  .scroll-container.both {
+    overflow: auto;
+  }
+  
+  /* =====================
+     CONTENT LAYOUT
+  ===================== */
+  
+  /* Vertical */
+  .scroll-container.vertical .scroll-content {
+    display: block;
+  }
+  
+  /* Horizontal */
+  .scroll-container.horizontal .scroll-content {
+    display: flex;
+    gap: 12px;
+    width: max-content;
+  }
+  
+  /* 🔥 BOTH FIX */
+  .scroll-container.both .scroll-content {
+    display: block; /* IMPORTANT: no inline-flex */
+  }
+
+  /* =====================
+   VERTICAL SCROLLBAR
+===================== */
+
+.scroll-container.v-none::-webkit-scrollbar:vertical {
+  width: 0px;
+}
+  
+  .scroll-container.v-thin::-webkit-scrollbar {
+    width: 4px;
+  }
+  
+  .scroll-container.v-medium::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  .scroll-container.v-thick::-webkit-scrollbar {
+    width: 14px;
+  }
+  
+  /* =====================
+     HORIZONTAL SCROLLBAR
+  ===================== */
+  .scroll-container.h-none::-webkit-scrollbar:horizontal {
+    height: 0px;
+  }
+  
+  .scroll-container.h-thin::-webkit-scrollbar {
+    height: 4px;
+  }
+  
+  .scroll-container.h-medium::-webkit-scrollbar {
+    height: 8px;
+  }
+  
+  .scroll-container.h-thick::-webkit-scrollbar {
+    height: 14px;
+  }
+
+  /* =====================
+     COMMON STYLING
+  ===================== */
+  
+  .scroll-container::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 6px;
+  }
+  
+  .scroll-container::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+  
+  /* Firefox */
+  .scroll-container {
+    scrollbar-width: auto;
+  }

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widget id="thhreemsoftware.co.in.scrollcontainer.ScrollContainer"
+    pluginWidget="true"
+    needsEntityContext="false"
+    offlineCapable="true"
+    supportedPlatform="Web"
+    xmlns="http://www.mendix.com/widget/1.0/">
+
+    <name>Scroll Container</name>
+    <description>Scrollable container widget</description>
+
+    <properties>
+
+        <!-- Appearance Group -->
+        <propertyGroup caption="Appearance">
+            <property key="height" type="string" defaultValue="300px">
+                <caption>Height</caption>
+                <description>Set container height (e.g. 300px)</description>
+            </property>
+
+            <property key="scrollDirection" type="enumeration" defaultValue="vertical">
+    <caption>Scroll Direction</caption>
+    <description>Select scroll direction</description>
+    <enumerationValues>
+        <enumerationValue key="vertical">Vertical</enumerationValue>
+        <enumerationValue key="horizontal">Horizontal</enumerationValue>
+        <enumerationValue key="both">Both</enumerationValue>
+    </enumerationValues>
+</property>
+<property key="width" type="string" defaultValue="100%">
+    <caption>Width</caption>
+    <description>Set container width (e.g. 300px, 100%)</description>
+</property>
+<property key="verticalScrollbar" type="enumeration" defaultValue="thin">
+    <caption>Vertical Scrollbar</caption>
+    <description>Select vertical scrollbar thickness</description>
+    <enumerationValues>
+        <enumerationValue key="none">None</enumerationValue>
+        <enumerationValue key="thin">Thin</enumerationValue>
+        <enumerationValue key="medium">Medium</enumerationValue>
+        <enumerationValue key="thick">Thick</enumerationValue>
+    </enumerationValues>
+</property>
+
+<property key="horizontalScrollbar" type="enumeration" defaultValue="thin">
+    <caption>Horizontal Scrollbar</caption>
+    <description>Select horizontal scrollbar thickness</description>
+    <enumerationValues>
+        <enumerationValue key="none">None</enumerationValue>
+        <enumerationValue key="thin">Thin</enumerationValue>
+        <enumerationValue key="medium">Medium</enumerationValue>
+        <enumerationValue key="thick">Thick</enumerationValue>
+    </enumerationValues>
+</property>
+        </propertyGroup>
+
+        <!-- Content Group -->
+        <propertyGroup caption="Content">
+
+            <property key="content" type="widgets">
+                <caption>Content</caption>
+                <description>Drop widgets inside this container</description>
+            </property>
+
+        </propertyGroup>
+
+    </properties>
+
+</widget>
