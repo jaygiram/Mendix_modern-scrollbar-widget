@@ -96,7 +96,27 @@
     background: #555;
   }
   
-  /* Firefox */
-  .scroll-container {
-    scrollbar-width: auto;
-  }
+/* =====================
+   FIREFOX FIX
+===================== */
+
+/* Default */
+.scroll-container {
+  scrollbar-width: auto;
+}
+
+/* Vertical NONE */
+.scroll-container.v-none {
+  scrollbar-width: none;
+}
+
+/* Horizontal NONE (Firefox limitation workaround) */
+.scroll-container.h-none {
+  scrollbar-width: none;
+}
+
+/* BOTH NONE */
+.scroll-container.v-none.h-none {
+  scrollbar-width: none;
+}
+  
