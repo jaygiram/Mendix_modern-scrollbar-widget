@@ -52,6 +52,15 @@
         <enumerationValue key="thick">Thick</enumerationValue>
     </enumerationValues>
 </property>
+<property key="autoHeight" type="boolean" defaultValue="false">
+    <caption>Auto Height</caption>
+    <description>Automatically adjust height to parent</description>
+</property>
+
+<property key="stickyHeader" type="boolean" defaultValue="false">
+    <caption>Sticky Header</caption>
+    <description>Keeps first child fixed while scrolling</description>
+</property>
         </propertyGroup>
 
         <!-- Content Group -->

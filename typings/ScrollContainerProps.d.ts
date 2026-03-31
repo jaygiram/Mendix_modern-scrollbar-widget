@@ -21,6 +21,8 @@ export interface ScrollContainerContainerProps {
     width: string;
     verticalScrollbar: VerticalScrollbarEnum;
     horizontalScrollbar: HorizontalScrollbarEnum;
+    autoHeight: boolean;
+    stickyHeader: boolean;
     content: ReactNode;
 }
 
@@ -40,5 +42,7 @@ export interface ScrollContainerPreviewProps {
     width: string;
     verticalScrollbar: VerticalScrollbarEnum;
     horizontalScrollbar: HorizontalScrollbarEnum;
+    autoHeight: boolean;
+    stickyHeader: boolean;
     content: { widgetCount: number; renderer: ComponentType<{ children: ReactNode; caption?: string }> };
 }
